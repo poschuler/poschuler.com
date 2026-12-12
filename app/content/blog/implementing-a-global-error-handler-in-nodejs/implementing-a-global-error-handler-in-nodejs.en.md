@@ -5,7 +5,6 @@ description: 'How to handle the errors of a Node.js REST API from a single place
 tags: ['nodejs', 'typescript', 'error-handling', 'backend']
 publishedAt: '2026-12-12'
 repository: 'https://github.com/poschuler/nodejs-global-error-handler'
-draft: true
 ---
 
 A global error handler is a pattern that lets us catch, in one central place, the exceptions an application throws and that were not handled anywhere else in the code. The pattern does not depend on the language or the kind of application, but here we will focus on implementing it in a REST API with Express and Fastify. Keep in mind that not every error is an exception. An email that is already registered or a blank name are known errors, and the application should handle them another way, for example with the Result pattern. Even so, the client should receive these errors in the same format as exceptions, which is why in this post both are built by the same function.
